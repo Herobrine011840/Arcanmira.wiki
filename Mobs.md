@@ -1,4 +1,3 @@
-All of the Arcanmira Mobs.
 #  Hyde
 The Hyde is one of the three most common mobs in Arcanmira. They spawn in caves, or anywhere that has a floor of Chert or Hydestone. 
 
