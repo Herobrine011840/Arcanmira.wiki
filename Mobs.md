@@ -1,3 +1,39 @@
+#  Glarewraith
+Glarewraiths are one of the three most common mobs in Arcanmira. They spawn in caves. 
+
+***
+<img width="197" height="270" alt="glarewraith-png" src="https://github.com/user-attachments/assets/aa57b21c-59ef-4bd3-9551-4a236ecd921c" />
+
+
+
+Health: 12
+
+Damage: 20 + 5 seconds of Wither II effect
+
+***
+### Drops:
+
+
+On death:
+
+ | Bone | 0-1 | 50% | Affected by Looting |
+ | Raw Darkmetal | 0-1 | 0.3% |
+ | Broken Tattered Key | 0-1 | 10% |
+ | Tattered Cloth | 0-2 | 8% | Affected by Looting |
+
+***
+
+
+### Behavior:
+temp
+
+***
+
+### Spawning:
+
+Hydes can spawn in any Arcanmira biome except the Veilgrove if there is not a Shattered nearby. They will only spawn in areas with a rocky floor that is not exposed to the sky.
+
+***
 #  Hyde
 The Hyde is one of the three most common mobs in Arcanmira. They spawn in caves, or anywhere that has a floor of Chert or Hydestone. 
 
