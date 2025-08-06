@@ -17,8 +17,11 @@ Damage: 20 + 5 seconds of Wither II effect
 On death:
 
  | Bone | 0-1 | 50% | Affected by Looting |
+
  | Raw Darkmetal | 0-1 | 0.3% |
+
  | Broken Tattered Key | 0-1 | 10% |
+
  | Tattered Cloth | 0-2 | 8% | Affected by Looting |
 
 ***
