@@ -25,13 +25,13 @@ On death:
 
 
 ### Behavior:
-temp
+Glarewraiths will float very slowly towards their target. When they are not close to a player, then they will be completely invisible, which makes them extremely dangerous with their high attack damage. If a Glarewraith is located in a Veilgrove biome, then they can attack Hydes and Serene Hydes, turning them into Cloaked. Glarewraiths will burn if exposed to sky outside of a Veilgrove.
 
 ***
 
 ### Spawning:
 
-Hydes can spawn in any Arcanmira biome except the Veilgrove if there is not a Shattered nearby. They will only spawn in areas with a rocky floor that is not exposed to the sky.
+Glarewraiths spawn in any Arcanmira biome in caves, or at any height in Veilgroves if there isn't a Shattered nearby.
 
 ***
 #  Hyde
