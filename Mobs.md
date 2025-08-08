@@ -1,3 +1,36 @@
+#  Eyespirit
+Eyespirits are the rarest of the three most common mobs in Arcanmira. They spawn in caves. 
+
+***
+<img width="409" height="359" alt="eyespirit-png" src="https://github.com/user-attachments/assets/cde35822-dc11-49f6-bdb3-3c058e18aec6" />
+
+
+
+Health: ∞ (Can only die to light)
+
+Damage: 14
+
+***
+### Drops:
+
+
+On death:
+
+ | Eyestone | 1 | 100% |
+
+***
+
+
+### Behavior:
+Eyespirits are giant crystallized eyeballs that float around caves. They will watch nearby players, but won't attack until you are closer to them. They have a very large attack range and high attack damage, which makes them dangerous in small spaces. Eyespirits cannot be hurt by normal means like attacking with a sword, instead, you will have to kill them with light. This includes exposing them to sunlight, a torch, or just throwing a Potion of Blinding Light on them.
+
+***
+
+### Spawning:
+
+Eyespirits spawn in any Arcanmira biome except Veilgroves in caves if there isn't a Shattered nearby.
+
+***
 #  Glarewraith
 Glarewraiths are one of the three most common mobs in Arcanmira. They spawn in caves. 
 
