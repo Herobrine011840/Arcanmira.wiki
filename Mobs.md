@@ -1,3 +1,39 @@
+#  Crumblehyde
+The Crumblehyde is an uncommon variant of the Hyde found in the Stone Gardens. 
+
+***
+<img width="234" height="424" alt="the-crumblehyde-png" src="https://github.com/user-attachments/assets/02934ae1-eda6-46fa-8803-8ebae7950b8e" />
+
+Health: 30 (Can only be damaged with a pickaxe)
+
+Damage: 5
+
+Armor: 3
+
+***
+### Drops:
+
+
+On death:
+
+ | Petronck Canopy | 0-1 | 33% |
+
+ | Petronck Geode | 0-1 | 1% |
+
+***
+
+
+### Behavior:
+Crumblehydes behave just like a normal Hyde. They will stalk the player and anger if you get too close. The unique part that makes this mob special is that it will block any melee or ranged attack unless the attacker is hitting it with a pickaxe.
+
+***
+
+### Spawning:
+
+Crumblehydes spawn in caves or on the surface exclusively within the Stone Gardens biome. The Shattered will stop this mob from spawning.
+
+***
+
 #  Eyespirit
 Eyespirits are the rarest of the three most common mobs in Arcanmira. They spawn in caves. 
 
