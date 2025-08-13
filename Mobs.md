@@ -33,6 +33,48 @@ Crumblehydes behave just like a normal Hyde. They will stalk the player and ange
 Crumblehydes spawn in caves or on the surface exclusively within the Stone Gardens biome. The Shattered will stop this mob from spawning.
 
 ***
+#  Elder Hyde
+The Elder Hyde is a rare, stronger version of the Hyde. 
+
+***
+<img width="575" height="827" alt="the-elder-hyde" src="https://github.com/user-attachments/assets/63c1acb2-ebf9-4bdb-a04c-21344321d7d1" />
+
+Health: 90
+
+Damage: 8
+
+Armor: 4
+
+***
+### Drops:
+
+
+On death:
+
+ | Elder Hydestone | 3-6 | 100% |
+
+ | Raw Eldbrass | 0-3 | 50% |
+
+ | Malachite | 0-3 | 50% |
+
+ | Diamond | 0-2 | 33% |
+
+ | Broken Safe Key | 0-1 | 10% |
+
+***
+
+
+### Behavior:
+Elder Hydes are similar to normal Hydes. They behave the same way as the normal Hydes, although they are larger and sometimes will wait before attacking.
+
+***
+
+### Spawning:
+
+Elder Hydes can spawn in any Arcanmira biome very rarely except the Veilgrove if there is not a Shattered nearby. They will only spawn in areas with a rocky floor that is not exposed to the sky. They can also spawn from Spawner Obelisks.
+
+***
+
 
 #  Eyespirit
 Eyespirits are the rarest of the three most common mobs in Arcanmira. They spawn in caves. 
@@ -103,7 +145,7 @@ Glarewraiths will float very slowly towards their target. When they are not clos
 
 ### Spawning:
 
-Glarewraiths spawn in any Arcanmira biome in caves, or at any height in Veilgroves if there isn't a Shattered nearby.
+Glarewraiths spawn in any Arcanmira biome in caves, or at any height in Veilgroves if there isn't a Shattered nearby. Spawner Obelisks in Burial Chambers and Glarecadavers can also spawn this mob.
 
 ***
 #  Hyde
@@ -136,6 +178,6 @@ Hydes are very curious creatures. They like to stalk the nearest player, and the
 
 ### Spawning:
 
-Hydes can spawn in any Arcanmira biome except the Veilgrove if there is not a Shattered nearby. They will only spawn in areas with a rocky floor that is not exposed to the sky.
+Hydes can spawn in any Arcanmira biome except the Veilgrove if there is not a Shattered nearby. They will only spawn in areas with a rocky floor that is not exposed to the sky. Hydes can be summoned by Spawner Obelisks in Sanctums or from Hyde Totems spawned by the Overlord.
 
 ***
