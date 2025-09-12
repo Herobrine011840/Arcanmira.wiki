@@ -1,0 +1,2 @@
+# Altorite Ingot:
+This rare alloy can be crafted with Arca Gems, Hardened Plating, and an Overlord Ingot within the Altorite Alloy Press, or dropped from the Shadow Overlord. Altorite is the strongest gear tier within this mod.
